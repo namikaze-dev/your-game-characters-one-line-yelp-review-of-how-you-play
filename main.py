@@ -5,7 +5,10 @@ without any specific habit, which read as a generic insult rather than a
 Yelp review of a real character. The final entry names concrete behaviour:
 14 deaths to the same spike pit, and he still hoards 63 healing potions
 'for a boss' he rage-quits before reaching. Specific numbers and the
-quoted excuse make the joke land as a one-line review.
+quoted excuse make the joke land as a one-line review. The exact counts
+(fourteen deaths, 63 potions) are what make the two stars feel personal:
+they sound tallied by someone who watched every run, not guessed, so the
+rating reads as earned disappointment rather than a generic complaint.
 """
 
 import os
